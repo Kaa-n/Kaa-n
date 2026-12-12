@@ -11,6 +11,10 @@
 
 - 🌱 I’m currently learning **Python, Go**
 
+- 👨‍💻 All of my projects are available at [https://my-portfolio-sage-kappa-68.vercel.app/](https://my-portfolio-sage-kappa-68.vercel.app/)
+
+- ⚡ Fun fact **I am an illustrator**
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/udhena-yurisaram" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="udhena-yurisaram" height="30" width="40" /></a>
@@ -22,6 +26,6 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kaa-n&show_icons=true&locale=en&layout=compact" alt="kaa-n" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kaa-n&show_icons=true&locale=en" alt="kaa-n" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kaa-n&show_icons=true&theme=tokyonight&locale=en" alt="kaa-n" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kaa-n&" alt="kaa-n" /></p>
